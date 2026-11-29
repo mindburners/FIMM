@@ -1,2 +1,3 @@
+v0.17 - Double-click the encoder: page list
 v0.16 - Name your sounds when you save them
 v0.15 - Notes In and Bass on SETUP
